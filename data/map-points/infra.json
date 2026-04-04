@@ -271,26 +271,6 @@
             "hidden": false
         },
         {
-            "id": "infra-rajd-farma---czesc-gowna",
-            "name": "Rajd Farma - część główna",
-            "category": "infra",
-            "x": 1854,
-            "z": -1470,
-            "description": "",
-            "tags": [],
-            "hidden": false
-        },
-        {
-            "id": "infra-rajd-farma--bad-omen",
-            "name": "Rajd Farma- Bad Omen",
-            "category": "infra",
-            "x": 1721,
-            "z": -969,
-            "description": "",
-            "tags": [],
-            "hidden": false
-        },
-        {
             "id": "infra-tor-wyscigowy",
             "name": "Tor Wyścigowy",
             "category": "infra",
