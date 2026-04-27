@@ -62,27 +62,6 @@
         }
     },
     {
-        "name": "papaja dizapir — usługi rozbiórkowe",
-        "symbols": [
-            "B",
-            "C",
-            "F"
-        ],
-        "knip": 20080226022,
-        "registrar_kesel": 56355633,
-        "location": {
-            "coordinates": {
-                "x": -2137,
-                "z": -2137
-            },
-            "address": {
-                "street": "Kaplica 2137",
-                "city": "Ziemiokoty",
-                "voivodeship": "Złowieckie"
-            }
-        }
-    },
-    {
         "name": "Urząd Miasta Spawnowice",
         "business_type": "PSK",
         "symbols": [
@@ -104,6 +83,7 @@
     },
     {
         "name": "Kofe Studio",
+        "business_type": "JDG",
         "symbols": [
             "F",
             "L",
@@ -125,6 +105,7 @@
     },
     {
         "name": "Znaksus meueueueueu JDG",
+        "business_type": "JDG",
         "symbols": [
             "F",
             "M"
@@ -144,25 +125,6 @@
         }
     },
     {
-        "name": "ZTK",
-        "symbols": [
-            "H"
-        ],
-        "knip": 20170226011,
-        "registrar_kesel": 55667447,
-        "location": {
-            "coordinates": {
-                "x": -1004,
-                "z": -1353
-            },
-            "address": {
-                "street": "Dworcowa 1/4",
-                "city": "Jusznica",
-                "voivodeship": "Wielkokabaczckie"
-            }
-        }
-    },
-    {
         "name": "Nilplep Atique",
         "symbols": [
             "G"
@@ -178,47 +140,6 @@
                 "street": "Willowa 1",
                 "city": "Nilplep",
                 "voivodeship": "Międzyrzeckie"
-            }
-        }
-    },
-    {
-        "name": "Znakeks",
-        "symbols": [
-            "G",
-            "J"
-        ],
-        "knip": 20170226033,
-        "registrar_kesel": 55667447,
-        "location": {
-            "coordinates": {
-                "x": -234,
-                "z": 309
-            },
-            "address": {
-                "street": "Kolejowa 3",
-                "city": "Susy",
-                "voivodeship": "Międzyrzeckie"
-            }
-        }
-    },
-    {
-        "version": "1.1",
-        "name": "Piekłostrady 2.0",
-        "symbols": [
-            "H"
-        ],
-        "knip": 20190226013,
-        "registrar_kesel": 55667447,
-        "location": {
-            "dimension": "Nether",
-            "coordinates": {
-                "x": -12,
-                "z": -5
-            },
-            "address": {
-                "street": "-",
-                "city": "-",
-                "voivodeship": "-"
             }
         }
     },
@@ -249,6 +170,7 @@
     {
         "version": "1.1",
         "name": "R.T. Pulsar Sp. z o.o.",
+        "business_type": "JDG",
         "symbols": [
             "C",
             "D",
@@ -308,7 +230,7 @@
     },
     {
         "version": "1.1",
-        "name": "Urząd Marszałkowski/Wojewódzki w Baraharadzie",
+        "name": "Urząd Marszałkowski\/Wojewódzki w Baraharadzie",
         "business_type": "PSK",
         "symbols": [
             "O"
@@ -331,6 +253,7 @@
     {
         "version": "1.1",
         "name": "SADEKS.SA",
+        "business_type": "JDG",
         "symbols": [
             "A",
             "F"
