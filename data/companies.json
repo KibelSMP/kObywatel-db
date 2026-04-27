@@ -1,6 +1,7 @@
 [
     {
         "name": "CYFRA PSK",
+        "business_type": "PSK",
         "symbols": [
             "J",
             "M",
@@ -83,6 +84,7 @@
     },
     {
         "name": "Urząd Miasta Spawnowice",
+        "business_type": "PSK",
         "symbols": [
             "O"
         ],
@@ -307,6 +309,7 @@
     {
         "version": "1.1",
         "name": "Urząd Marszałkowski/Wojewódzki w Baraharadzie",
+        "business_type": "PSK",
         "symbols": [
             "O"
         ],
@@ -350,6 +353,7 @@
     {
         "version": "1.1",
         "name": "CBŚ - Centralne Biuro Śledcze PSK",
+        "business_type": "PSK",
         "symbols": [
             "O"
         ],
@@ -371,6 +375,7 @@
     {
         "version": "1.1",
         "name": "Kancelaria Sejmu",
+        "business_type": "PSK",
         "symbols": [
             "O"
         ],
