@@ -859,6 +859,19 @@
       "hidden": false
     },
     {
+      "id": "loc-spozywin",
+      "name": "Spożywin",
+      "category": "miasto_duze",
+      "x": -4233,
+      "z": 246,
+      "description": "Woj.: Grzegórzeckie, Typ: large",
+      "tags": [
+        "type:large",
+        "woj:Grzegórzeckie"
+      ],
+      "hidden": false
+    },
+    {
       "id": "loc-krzywy-las",
       "name": "Krzywy Las",
       "category": "miasto_duze",
