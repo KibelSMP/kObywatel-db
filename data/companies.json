@@ -344,5 +344,27 @@
                 "voivodeship": "Grzegórzeckie"
             }
         }
+    },
+    {
+        "version": "1.1",
+        "name": "Spłuczkova Shopping Center",
+        "business_type": "JDG",
+        "symbols": [
+            "L"
+        ],
+        "knip": 20070726015,
+        "registrar_kesel": 55475590,
+        "location": {
+            "dimension": "Overworld",
+            "coordinates": {
+                "x": -630,
+                "z": -820
+            },
+            "address": {
+                "street": "ul. Społeczna 2",
+                "city": "Mirczyce-Zdrój",
+                "voivodeship": "Wielkokabaczckie"
+            }
+        }
     }
 ]
